@@ -1,8 +1,8 @@
 # Captchas Gen — Wiki
  
-Bem-vindo à wiki do projeto **Captchas Gen**, desenvolvido no âmbito da U.C. *Ambientes de Desenvolvimento Colaborativo* (ISE – Universidade do Algarve).
+Bem-vindo à wiki do projeto **Captchas Gen**, desenvolvido no âmbito da disciplina *Ambientes de Desenvolvimento Colaborativo*.
  
-O projeto é uma aplicação **Python de consola** que gera imagens de CAPTCHA (com Pillow) e as guarda ou descarrega em PNG.
+O projeto é uma aplicação de criação de CAPTCHAS.
  
 ## Índice
  
