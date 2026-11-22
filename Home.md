@@ -12,7 +12,6 @@ O projeto é uma aplicação de criação de CAPTCHAS.
 | [Repositório](Repositorio) | Como clonar, instalar, executar e testar |
 | [Fluxo de trabalho Git](Fluxo-de-trabalho-Git) | Ramos, commits e pull requests |
 | [Estrutura de pastas](Estrutura-de-pastas) | O que contém cada pasta e módulo |
-| [Estruturas de dados](Estruturas-de-dados) | Tipos e objetos usados no código |
 | [Base de dados](Base-de-dados) | Estado atual e planos de persistência |
 | [Parâmetros do projeto](Parametros-do-projeto) | Configuração em `settings.py` |
 | [Esquema da aplicação](Esquema-da-aplicacao) | Fluxo e wireframe da consola |
