@@ -1,6 +1,6 @@
 # Fluxo de trabalho Git
 
-## Branches
+## Branch
 
 | Branch | Utilização |
 |------|------------|
