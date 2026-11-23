@@ -42,7 +42,6 @@ Ligações úteis:
 ## Documentação
 
 - [Guia de Markdown do GitHub](https://docs.github.com/pt/get-started/writing-on-github)
-- [Mermaid (diagramas em Markdown)](https://mermaid.js.org/)
 - Docstrings em Python: [PEP 257](https://peps.python.org/pep-0257/)
 - [Pillow (geração de imagens)](https://pillow.readthedocs.io/)
 - [SQLite com Python](https://docs.python.org/3/library/sqlite3.html)
