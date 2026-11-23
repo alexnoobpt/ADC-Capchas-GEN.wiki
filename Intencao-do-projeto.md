@@ -7,11 +7,15 @@ Criar uma aplicação de consola em Python que permite a cada utilizador **gerar
 ## Âmbito
 
 **Inclui:**
-- Criação de conta e início de sessão.
-- Geração de imagens de CAPTCHA (nos CAPTCHAs de texto, o código é riscado com traços para dificultar a leitura automática).
-- Vários tipos de desafio, cada um com a sua geração e resolução.
+- Criação de conta (username, email validado e password de pelo menos 6 caracteres, guardada com hash) e início de sessão.
+- Três tipos de desafio, cada um com 3 níveis de dificuldade:
+  - **Texto:** código com letras, dígitos e símbolos; o utilizador responde a uma pergunta sobre ele (ex.: quantas vogais tem).
+  - **Emoji:** escolher, entre 9 opções, os emojis de uma categoria.
+  - **Matemático:** resolver uma operação.
+- Geração de imagens de CAPTCHA (nos de texto, o código é riscado com traços para dificultar a leitura automática).
 - Criar, ver, editar e eliminar CAPTCHAs, guardados por utilizador numa base de dados SQLite.
-- Visualização da imagem no terminal e exportação para PNG.
+- Visualização da imagem no terminal e download para PNG.
+- Comunidade de CAPTCHAs: publicações com votos (like/dislike).
 - Testes automáticos com `pytest`.
 
 **Não inclui (por agora):**
