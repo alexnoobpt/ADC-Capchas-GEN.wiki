@@ -4,9 +4,10 @@ Repositório: <https://github.com/alexnoobpt/ADC-Capchas-GEN>
 
 ## Requisitos
 
-- Python 3.10 ou superior
+- **Python 3.10 ou superior** (o código usa `tuple[int, int, int]` e `Path | None`)
+- **Pillow >= 10.1** (única dependência, em `requirements.txt`)
 - Git
-- Um terminal (para a visualização de imagens, ver `utils/terminal.py`)
+- Um terminal
 
 ## Clonar
 
@@ -32,17 +33,35 @@ pip install -r requirements.txt
 
 ## Executar
 
-O ponto de entrada é `client/src/main.py` (login e menu principal):
+Os módulos importam-se como `from src...`, por isso a aplicação tem de ser executada **a partir da pasta `client/`**, como módulo:
 
 ```bash
-python client/src/main.py
+cd client
+python -m src.main
 ```
 
-> Na primeira execução a base de dados SQLite é criada automaticamente (`database/db.sqlite`), com base no esquema em `database/databasecode.sql`.
+> Executar `python client/src/main.py` a partir da raiz não funciona: o Python não encontra o pacote `src`.
+
+Outros pontos de entrada (úteis para desenvolvimento), todos a partir de `client/`:
+
+| Comando | O que faz |
+|---------|-----------|
+| `python -m src.main` | Aplicação completa: login e menu principal |
+| `python -m src.user.main` | Só o menu de login / criação de conta |
+| `python -m src.captchas.main` | Login e depois só o menu de gestão de CAPTCHAs |
+| `python -m src.app` | Gera uma imagem simples de CAPTCHA, guarda-a em PNG e oferece fazer download |
+
+### Base de dados
+
+Não é preciso criá-la à mão: `init_db()` é chamada ao arrancar e executa `database/databasecode.sql`, que cria as tabelas (se não existirem) e insere os tipos Texto, Emoji e Matemático. O ficheiro `database/db.sqlite` é criado na primeira execução.
+
+### Imagens geradas
+
+`OUTPUT_DIR` é `Path("output")`, relativo à pasta onde se corre a aplicação. Correndo a partir de `client/`, as imagens ficam em `client/output/`.
 
 ## Testar
 
-O ficheiro `pytest.ini` indica ao pytest para importar a partir de `client/`, por isso basta correr na raiz:
+O `pytest.ini` define `pythonpath = client` e `testpaths = tests`, por isso os testes correm a partir da **raiz** do repositório:
 
 ```bash
 pytest
