@@ -13,19 +13,6 @@
 
 Os CAPTCHAs pertencem a um utilizador: cada conta só gere os seus. As operações usam consultas parametrizadas (`?`).
 
-## Diagrama entidade-relação
-
-```mermaid
-erDiagram
-    user ||--o{ captchas : "cria"
-    captchas_type ||--o{ captchas : "classifica"
-    captchas ||--o{ captchas_image : "tem"
-    user ||--o{ publicacao : "publica"
-    captchas ||--o{ publicacao : "é publicado em"
-    publicacao ||--o{ publicacao_voto : "recebe"
-    user ||--o{ publicacao_voto : "vota"
-```
-
 ## Tabelas
 
 ### `user`
